@@ -1,0 +1,81 @@
+body {
+    text-align: center;
+    font-family: 'Happy Monkey', cursive;
+    background: linear-gradient(#a2d2ff,#EFB0C9);
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1 , h2 , h4 , p{
+    text-shadow: 0px 0px  1px black;
+}
+
+.birthday-image {
+    width: 250px;
+    height: auto;
+    border-radius: 50%;
+    border: 6px solid #EFB0C9;
+}
+
+#bday-age {
+    background-color: #EFB0C9;
+        padding: 5px 10px;
+        border-radius: 5px;
+        margin: 5px 0 10px 0;
+
+}
+#bday-date {
+    margin: 0;
+    background-color: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gift-section {
+    margin-top: 50px;
+}
+
+.gift-title {
+    margin-bottom: 10px;
+}
+.gift-hint {
+    margin-top: 0;
+}
+
+.gift-img {
+    width: 90%;
+    max-width: 400px;
+    aspect-ratio: 1 / 1; 
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("gift.jpeg");
+    background-size: cover;
+    background-position: center;
+    transition: 0.3s;
+}
+
+#gift-img-happy:hover {
+    background-image: url("happy-snoopy.gif");
+}
+#gift-img-cute:hover {
+    background-image: url("cute-pinch.gif");
+}
+#gift-img-glass {
+    height: 300px;
+}
+#gift-img-glass:hover {
+    background-image: url("cheers.gif");
+}
+
+#footer {
+    width: 400px;
+    margin: 0 top;
+}
